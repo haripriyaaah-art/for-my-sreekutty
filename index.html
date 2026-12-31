@@ -1,1 +1,114 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Sreekutty ❤️</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 25px 15px;
+  background: linear-gradient(135deg,#ffe0ec,#fff1f5,#ffd6e7);
+  color: #74334f;
+  font-family: 'Trebuchet MS',sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+main { max-width: 650px; margin: auto; }
+h1 { color: #d63375; font-size: 36px; }
+.photo {
+  width: 100%;
+  max-width: 390px;
+  border: 7px solid white;
+  border-radius: 24px;
+  box-shadow: 0 8px 25px #d8759b55;
+  margin: 20px auto;
+}
+.message {
+  background: #ffffffdc;
+  padding: 25px;
+  border-radius: 22px;
+  line-height: 1.9;
+  margin: 20px 0;
+}
+button {
+  background: #e84c89;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 15px;
+}
+#surprise { display: none; }
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 7s linear forwards;
+  pointer-events: none;
+}
+@keyframes float {
+  to { transform: translateY(-110vh); opacity: 0; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Happy New Year 2027 ❤️</h1>
+<p>A little surprise for my favourite person 🧸</p>
+
+<h2>To my Sreekutty 💗</h2>
+
+<img class="photo" src="IMG_0125.jpeg" alt="Our picture">
+
+<section class="message">
+<p>Another year begins, and I just want to say how grateful I am to have you in my life.</p>
+
+<p>I hope we get to experience all its beautiful moments together. More laughs, more silly fights, more late-night conversations, more memories and endless love.</p>
+
+<p>Enikku ella divasavum ninne ingane thanne snehikkanam. Nammal thammil ethra misunderstandings undayalum, let's never stop understanding and choosing each other. ❤️</p>
+
+<p>I don't need a perfect year. I just want a year with you in it.</p>
+
+<h3>Ee varshavum, adutha varshavum, ennum nee thanne ente favourite person. ❤️</h3>
+<h2>I love you, Sreekutty! 💋</h2>
+</section>
+
+<button onclick="document.getElementById('surprise').style.display='block'">
+Open your little surprise 💌
+</button>
+
+<section class="message" id="surprise">
+<h2>A little note for you 💌</h2>
+<p>I don't know how to explain how special you are to me. Sometimes I may not express it properly, but one thing I never want you to doubt is how much you mean to me.</p>
+
+<p>I don't expect us to be perfect. I just want us to grow together, understand each other better, and never give up on what we have.</p>
+
+<p>Ente life-il nee vannathinu shesham, so many little moments became special just because of you.</p>
+
+<p>Thank you for being my person. I hope 2027 gives us more reasons to smile together.</p>
+
+<h2>I love you, Sreekutty. ❤️</h2>
+</section>
+
+<p>Made with endless love, just for you ❤️</p>
+</main>
+
+<script>
+setInterval(() => {
+ const heart = document.createElement('div');
+ heart.className = 'heart';
+ heart.textContent = ['❤️','💕','💗','🧸'][Math.floor(Math.random()*4)];
+ heart.style.left = Math.random()*100+'vw';
+ heart.style.fontSize = (15+Math.random()*20)+'px';
+ document.body.appendChild(heart);
+ setTimeout(()=>heart.remove(),7000);
+},700);
+</script>
+</body>
+</html>
+
